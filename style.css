@@ -912,82 +912,58 @@ body {
 
 /* Hero Section - UPDATED PADDING FOR NEW NAVBAR HEIGHT */
 .hero {
-  position: relative;
-  min-height: 100vh;
-  display: flex;
-  align-items: center;
-  overflow: hidden;
-  background: linear-gradient(135deg, var(--political-primary) 0%, var(--political-accent) 50%, var(--political-secondary) 100%);
-  padding-top: 120px; /* Increased to account for taller navbar */
+    position: relative;
+    width: 100%;
+    height: 100vh;
+    min-height: 600px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    overflow: hidden;
 }
-
 .hero-background {
-  position: absolute;
-  top: 0;
-  left: 0;
-  right: 0;
-  bottom: 0;
-  background: 
-    radial-gradient(circle at 20% 80%, rgba(255, 103, 31, 0.3) 0%, transparent 50%),
-    radial-gradient(circle at 80% 20%, rgba(4, 106, 56, 0.3) 0%, transparent 50%),
-    radial-gradient(circle at 40% 40%, rgba(6, 3, 141, 0.2) 0%, transparent 50%);
+    background: url('480981332_1228810611938345_2448964973500570792_n.jpg') center center/cover no-repeat;
+    position: absolute;
+    width: 100%;
+    height: 100%;
+    top: 0; left: 0;
+    z-index: 1;
 }
-
 .hero-overlay {
-  position: absolute;
-  top: 0;
-  left: 0;
-  right: 0;
-  bottom: 0;
-  background: var(--overlay-dark);
+    position: absolute;
+    top: 0; left: 0;
+    width: 100%; height: 100%;
+    background: rgba(0,0,0,0.35); /* Adjust opacity for text readability */
+    z-index: 2;
 }
-
 .hero-content {
-  position: relative;
-  z-index: 2;
-  width: 100%;
-  padding-top: 0; /* Remove extra padding since we added it to hero */
+    position: relative;
+    z-index: 3;
+    width: 100%;
+    height: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding-top: 80px;
 }
-
 .hero-text {
-  text-align: center;
-  color: var(--text-on-dark);
-  max-width: 800px;
-  margin: 0 auto;
+    color: #fff;
+    text-align: center;
+    max-width: 700px;
+    margin: 0 auto;
+    text-shadow: 0 4px 16px rgba(0,0,0,0.3);
 }
-
-.hero-text h1 {
-  font-size: clamp(2.5rem, 5vw, 4rem);
-  font-weight: var(--font-weight-bold);
-  margin-bottom: var(--space-20);
-  text-shadow: 3px 3px 6px rgba(0, 0, 0, 0.4);
-  line-height: 1.2;
-  color: var(--text-on-dark);
-}
-
-.hero-subtitle {
-  font-size: var(--font-size-2xl);
-  font-weight: var(--font-weight-medium);
-  margin-bottom: var(--space-16);
-  opacity: 0.95;
-  color: var(--text-on-dark);
-  text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.3);
-}
-
-.hero-description {
-  font-size: var(--font-size-lg);
-  margin-bottom: var(--space-32);
-  opacity: 0.9;
-  line-height: 1.7;
-  color: var(--text-on-dark);
-  text-shadow: 1px 1px 2px rgba(0, 0, 0, 0.3);
-}
-
-.hero-buttons {
-  display: flex;
-  gap: var(--space-16);
-  justify-content: center;
-  flex-wrap: wrap;
+@media (max-width: 768px) {
+    .hero {
+        min-height: 350px;
+    }
+    .hero-text h1 {
+        font-size: 2rem;
+    }
+    .hero-text .hero-subtitle,
+    .hero-text .hero-description {
+        font-size: 1rem;
+    }
 }
 
 /* Button Styles */
